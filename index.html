@@ -10,6 +10,31 @@
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="components/components.css">
 <link rel="stylesheet" href="charts/chart-theme.css">
+<style>
+/* Logo section: shows the official logo files as supplied */
+.vc-logo-img { display:block; width:100%; max-width:520px; height:auto; }
+.vc-logo--white { filter: brightness(0) invert(1); }
+.vc-logo-stage { border:1px solid var(--vc-border); padding: var(--vc-space-6); display:flex; align-items:center; justify-content:center; min-height:150px; }
+.vc-logo-stage--dark { background: var(--vc-black); border-color: var(--vc-black); }
+.vc-logo-files { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--vc-space-4); }
+.vc-logo-file { display:flex; flex-direction:column; gap: var(--vc-space-1); padding: var(--vc-space-4); border:1px solid var(--vc-border); color:inherit; text-decoration:none; }
+.vc-logo-file:hover { border-color: var(--vc-black); }
+.vc-logo-file:hover .vc-logo-file__name { text-decoration: underline; }
+.vc-logo-file__thumb { display:flex; align-items:center; justify-content:center; height:84px; padding: 0 var(--vc-space-4); margin-bottom: var(--vc-space-3); background: var(--vc-white); border:1px solid var(--vc-border); }
+.vc-logo-file__thumb img { width:100%; height:auto; }
+.vc-logo-file__thumb--checker { background-color:#fff; background-image: linear-gradient(45deg,#eee 25%,transparent 25%,transparent 75%,#eee 75%), linear-gradient(45deg,#eee 25%,transparent 25%,transparent 75%,#eee 75%); background-size:16px 16px; background-position:0 0,8px 8px; }
+.vc-logo-file__badge { display:inline-block; vertical-align:middle; padding:3px 5px; font-family: var(--vc-font-sans); font-weight: var(--vc-weight-bold); font-size: 0.625rem; letter-spacing: var(--vc-track-kicker); text-transform: uppercase; color: var(--vc-white); background: var(--vc-black); }
+.vc-logo-file__fmt { font-family: var(--vc-font-sans); font-weight: var(--vc-weight-black); font-size: 1.5rem; line-height:1; }
+.vc-logo-file__name { font-family: var(--vc-font-sans); font-weight: var(--vc-weight-bold); font-size: var(--vc-size-small); }
+.vc-logo-file__spec { font-size: var(--vc-size-small); color: var(--vc-charcoal); }
+.vc-logo-file__use { font-size: var(--vc-size-small); margin-top: var(--vc-space-2); }
+.vc-logo-clear { border:1px solid var(--vc-border); padding: var(--vc-space-6); display:flex; justify-content:center; }
+.vc-logo-clear__zone { padding:32px; outline:1px dashed var(--vc-accent); background: repeating-linear-gradient(45deg, rgba(255,124,83,.10) 0 6px, transparent 6px 12px); }
+.vc-logo-clear__zone img { display:block; height:64px; width:auto; background: var(--vc-white); }
+.vc-logo-swatches { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:2px; }
+.vc-logo-swatches > div { padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center; }
+.vc-logo-swatches img { width:100%; max-width:120px; height:auto; }
+</style>
 </head>
 <body>
 
@@ -19,7 +44,7 @@
   <span class="vc-nav__tagline">Design system.</span>
   <ul class="vc-nav__links">
     <li><a href="#brand">Brand</a></li>
-    <li><a href="#wordmark">Wordmark</a></li>
+    <li><a href="#logo">Logo</a></li>
     <li><a href="#color">Color</a></li>
     <li><a href="#type">Type</a></li>
     <li><a href="#article-type">Article type</a></li>
@@ -76,55 +101,118 @@
   </p>
 </section>
 
-<!-- ============ WORDMARK ============ -->
-<section id="wordmark">
+<!-- ============ LOGO ============ -->
+<section id="logo">
   <div class="vc-section-head">
-    <h2 class="vc-section-head__title">Wordmark</h2>
+    <h2 class="vc-section-head__title">Logo</h2>
     <a class="vc-section-head__link" href="docs/BRAND.md#wordmark">Rules →</a>
   </div>
   <hr class="vc-hairline">
 
   <div class="vc-grid vc-grid--2">
     <div>
-      <p>The canonical wordmark is set in <strong>Bayard</strong> (Vocal Type), a sans inspired by the 1963 March on Washington for Jobs and Freedom. Bayard is licensed as a retail font, not a web font — the live site ships it as a raster image.</p>
-      <p>For web uses where a real <strong>text wordmark</strong> is preferred (accessibility, dark-mode recoloring, dynamic sizing, embedded artifacts), use the Halyard-based <code>.vc-wordmark</code> component. It reads as "in system" and degrades cleanly. Never typeset "Vital City" in any other sans, in mixed case, or with the logo PNG below ~90px wide.</p>
+      <p>The Vital City logo is the words VITAL CITY set in <strong>Bayard</strong> (Vocal Type), a face drawn from the hand-lettered signs of the 1963 March on Washington for Jobs and Freedom and named for Bayard Rustin. It comes in one lockup, horizontal, and one color, black.</p>
+      <p>The files below are the official artwork from the May 2024 high-res logo set. Use them as they are. Don’t retype the logo, trace it, redraw it or rebuild it in another font.</p>
       <p class="vc-kicker vc-kicker--muted" style="margin-top: var(--vc-space-4);">Rules at a glance</p>
       <ul>
-        <li>Horizontal lockup is primary; stacked and vertical are secondary.</li>
-        <li>Clear space: at least 50% of the height of the "V" on all sides.</li>
-        <li>Minimum: 1.25"/90px wide horizontal; 0.5"/54px tall stacked.</li>
-        <li>Color: Black by default, White on dark fields. Never any other color.</li>
-        <li>Never stretch, skew, angle, shadow, or place on a busy background.</li>
+        <li>Horizontal lockup only. The official set has no stacked or vertical file.</li>
+        <li>Clear space: at least half the height of the “V” on every side.</li>
+        <li>Minimum size: 1.25 inches wide in print, 90 pixels wide on screen.</li>
+        <li>Color: black by default, white on black or a similarly dark field. Never any other color.</li>
+        <li>Never stretch, skew, angle, add a shadow or set it on a busy background.</li>
       </ul>
     </div>
     <div>
-      <p class="vc-meta" style="margin-bottom: var(--vc-space-2);">Horizontal (primary)</p>
-      <div style="border: 1px solid var(--vc-border); padding: var(--vc-space-6); margin-bottom: var(--vc-space-4); display:flex; align-items:center; justify-content:center;">
-        <span class="vc-wordmark vc-wordmark--xl">VITAL&nbsp;CITY</span>
+      <p class="vc-meta" style="margin-bottom: var(--vc-space-2);">Black (default)</p>
+      <div class="vc-logo-stage">
+        <img class="vc-logo-img" src="assets/vc-logo-black.png" width="1200" height="250" alt="Vital City">
       </div>
-
-      <p class="vc-meta" style="margin-bottom: var(--vc-space-2);">Stacked (secondary)</p>
-      <div style="border: 1px solid var(--vc-border); padding: var(--vc-space-6); margin-bottom: var(--vc-space-4); display:flex; align-items:center; justify-content:center;">
-        <span class="vc-wordmark vc-wordmark--stacked" style="font-size: 2.5rem;"><span>VITAL</span><span>CITY</span></span>
-      </div>
-
-      <p class="vc-meta" style="margin-bottom: var(--vc-space-2);">On dark</p>
-      <div style="background: var(--vc-black); padding: var(--vc-space-6); display:flex; align-items:center; justify-content:center;">
-        <span class="vc-wordmark vc-wordmark--large vc-wordmark--white">VITAL&nbsp;CITY</span>
+      <p class="vc-meta" style="margin: var(--vc-space-4) 0 var(--vc-space-2);">White, on dark fields</p>
+      <div class="vc-logo-stage vc-logo-stage--dark">
+        <img class="vc-logo-img vc-logo--white" src="assets/vc-logo-black.png" width="1200" height="250" alt="Vital City">
       </div>
     </div>
   </div>
 
+  <p class="vc-kicker vc-kicker--muted" style="margin: var(--vc-space-6) 0 var(--vc-space-3);">Download the files</p>
+  <div class="vc-logo-files">
+    <a class="vc-logo-file" href="assets/vc-logo-black.png" download="vc-logo-black.png">
+      <span class="vc-logo-file__thumb vc-logo-file__thumb--checker"><img src="assets/vc-logo-black.png" alt=""></span>
+      <span class="vc-logo-file__fmt">PNG</span>
+      <span class="vc-logo-file__name">vc-logo-black.png</span>
+      <span class="vc-logo-file__spec">1,200 × 250 px · transparent background · 12 KB</span>
+      <span class="vc-logo-file__use">Web pages, slides, documents. The one to reach for first.</span>
+    </a>
+    <a class="vc-logo-file" href="assets/vc-logo-black.jpg" download="vc-logo-black.jpg">
+      <span class="vc-logo-file__thumb"><img src="assets/vc-logo-black.png" alt=""></span>
+      <span class="vc-logo-file__fmt">JPG</span>
+      <span class="vc-logo-file__name">vc-logo-black.jpg</span>
+      <span class="vc-logo-file__spec">1,200 × 249 px · white background · CMYK · 701 KB</span>
+      <span class="vc-logo-file__use">Print, and forms or apps that won’t take a PNG.</span>
+    </a>
+    <a class="vc-logo-file" href="assets/vc-logo-black.eps" download="vc-logo-black.eps">
+      <span class="vc-logo-file__thumb"><img src="assets/vc-logo-black.png" alt=""></span>
+      <span class="vc-logo-file__fmt">EPS <span class="vc-logo-file__badge">Vector</span></span>
+      <span class="vc-logo-file__name">vc-logo-black.eps</span>
+      <span class="vc-logo-file__spec">Vector, scales to any size · 1.2 MB</span>
+      <span class="vc-logo-file__use">Printers, sign makers, merch vendors.</span>
+    </a>
+    <a class="vc-logo-file" href="assets/vc-logo-black.ai" download="vc-logo-black.ai">
+      <span class="vc-logo-file__thumb"><img src="assets/vc-logo-black.png" alt=""></span>
+      <span class="vc-logo-file__fmt">AI <span class="vc-logo-file__badge">Vector</span></span>
+      <span class="vc-logo-file__name">vc-logo-black.ai</span>
+      <span class="vc-logo-file__spec">Adobe Illustrator master · 1.2 MB</span>
+      <span class="vc-logo-file__use">The editable source, for designers.</span>
+    </a>
+  </div>
+
+  <div class="vc-grid vc-grid--2" style="margin-top: var(--vc-space-6);">
+    <div>
+      <p class="vc-kicker vc-kicker--muted" style="margin-bottom: var(--vc-space-3);">Clear space</p>
+      <div class="vc-logo-clear">
+        <div class="vc-logo-clear__zone"><img src="assets/vc-logo-black.png" width="1200" height="250" alt="Vital City logo with its clear-space margin outlined"></div>
+      </div>
+      <p class="vc-meta" style="margin-top: var(--vc-space-2);">Dashed line = half the height of the “V”</p>
+    </div>
+    <div>
+      <p class="vc-kicker vc-kicker--muted" style="margin-bottom: var(--vc-space-3);">Smallest allowed</p>
+      <div class="vc-logo-stage" style="min-height: 0;">
+        <img src="assets/vc-logo-black.png" width="90" height="19" alt="Vital City logo at 90 pixels wide">
+      </div>
+      <p class="vc-meta" style="margin-top: var(--vc-space-2);">90 px wide on screen · 1.25 in. in print</p>
+    </div>
+  </div>
+
   <p class="vc-kicker vc-kicker--muted" style="margin: var(--vc-space-6) 0 var(--vc-space-3);">On palette colors</p>
-  <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 2px;">
-    <div style="background:#dde44c; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
-    <div style="background:#ff7c53; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
-    <div style="background:#9b9fbc; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
-    <div style="background:#cea9be; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
-    <div style="background:#e7466d; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark vc-wordmark--white" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
-    <div style="background:#394882; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark vc-wordmark--white" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
-    <div style="background:#217ebe; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark vc-wordmark--white" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
-    <div style="background:#050507; padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center;"><span class="vc-wordmark vc-wordmark--white" style="font-size:1.25rem;">VITAL&nbsp;CITY</span></div>
+  <p style="max-width: 62ch;">There is no white file. To get the white logo, recolor the black PNG in CSS with <code>filter: brightness(0) invert(1);</code>, as the swatches below do on the dark colors.</p>
+  <div class="vc-logo-swatches">
+    <div style="background:#dde44c;"><img src="assets/vc-logo-black.png" alt="Vital City logo on Chartreuse"></div>
+    <div style="background:#ff7c53;"><img src="assets/vc-logo-black.png" alt="Vital City logo on Safety Orange"></div>
+    <div style="background:#9b9fbc;"><img src="assets/vc-logo-black.png" alt="Vital City logo on Periwinkle"></div>
+    <div style="background:#cea9be;"><img src="assets/vc-logo-black.png" alt="Vital City logo on Rose"></div>
+    <div style="background:#e7466d;"><img class="vc-logo--white" src="assets/vc-logo-black.png" alt="Vital City logo in white on Magenta"></div>
+    <div style="background:#394882;"><img class="vc-logo--white" src="assets/vc-logo-black.png" alt="Vital City logo in white on Indigo"></div>
+    <div style="background:#217ebe;"><img class="vc-logo--white" src="assets/vc-logo-black.png" alt="Vital City logo in white on Cerulean"></div>
+    <div style="background:#050507;"><img class="vc-logo--white" src="assets/vc-logo-black.png" alt="Vital City logo in white on Black"></div>
+  </div>
+
+  <!-- Text wordmark: the web stand-in for small and data-product chrome -->
+  <div id="wordmark" class="vc-grid vc-grid--2" style="margin-top: var(--vc-space-7);">
+    <div>
+      <p class="vc-kicker vc-kicker--muted">Text wordmark (web stand-in)</p>
+      <p>Bayard is licensed as a retail font, not a web font, so it can’t be typed on a page. In small or data-product chrome (nav bars, chart pages, dashboards, embeds) use the Halyard-based <code>.vc-wordmark</code> component instead of the logo file. It recolors for dark mode, sizes with the text and reads as in system.</p>
+      <p>For formal and external pieces (decks, invites, app icons, print) use the logo files above. Never typeset “Vital City” in any other sans or in mixed case.</p>
+    </div>
+    <div>
+      <p class="vc-meta" style="margin-bottom: var(--vc-space-2);">Horizontal</p>
+      <div style="border: 1px solid var(--vc-border); padding: var(--vc-space-6); margin-bottom: var(--vc-space-4); display:flex; align-items:center; justify-content:center;">
+        <span class="vc-wordmark vc-wordmark--xl">VITAL&nbsp;CITY</span>
+      </div>
+      <p class="vc-meta" style="margin-bottom: var(--vc-space-2);">Stacked (text only; no logo file)</p>
+      <div style="border: 1px solid var(--vc-border); padding: var(--vc-space-6); display:flex; align-items:center; justify-content:center;">
+        <span class="vc-wordmark vc-wordmark--stacked" style="font-size: 2.5rem;"><span>VITAL</span><span>CITY</span></span>
+      </div>
+    </div>
   </div>
 </section>
 
