@@ -226,7 +226,7 @@ Invective. Ad hominem. Partisan scorekeeping. Vibes-only op-eds. Outrage-built p
 ### Photography & imagery
 
 - **Photography is the primary imagery system.** Illustration is reserved for contributor portraits only — story art is essentially always photography.
-- **Source:** high-quality editorial photography — typically **Getty**, **Magnum**, or **independent NYC photographers** working in a documentary register. Never AI-generated, never generic stock, never studio shots.
+- **Source:** **independent NYC photographers** working in a documentary register, licensed directly, are the first choice. **Getty**, **Magnum** and the other agencies fill in when a piece needs something the independents don't have. Never AI-generated, never generic stock, never studio shots.
 - **High contrast**, bold shapes and lines. Creative angles and crops that feel natural, not contrived.
 - **4:1 color-to-black-and-white ratio or more color.**
 - **Depicts the grit and charm of New York** — artistic or documentary, never advocacy or activism.

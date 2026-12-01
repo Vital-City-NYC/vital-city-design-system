@@ -116,7 +116,7 @@ Erudite serif by TypeShop Collection. Self-hosted TTF at `fonts/GascogneTS-Light
 - **Hard subjects, obliquely** — a place, an object, an aftermath. Nothing flip; no police tape.
 - **Book reviews** — a period or street photo that fits the argument, never the cover.
 
-Sources: Getty, Magnum, independent New York photographers licensed directly, Redux and AP for New York politics, the Mayoral Photography Office, public archives for pre-1940 history. Credits run "Name / Agency"; direct licenses carry the name only. See the Photography section of `index.html` for examples.
+Sources: independent New York photographers, licensed directly, come first. When their work doesn't cover what a piece needs (a particular person, event, era or institution), use Getty, Magnum, Redux and AP for New York politics, the Mayoral Photography Office, or public archives for pre-1940 history. Credits run "Name / Agency"; direct licenses carry the name only. See the Photography section of `index.html` for examples.
 
 ## Illustration
 
