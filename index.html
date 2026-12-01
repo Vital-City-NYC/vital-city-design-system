@@ -34,6 +34,18 @@
 .vc-logo-swatches { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:2px; }
 .vc-logo-swatches > div { padding: var(--vc-space-5); display:flex; align-items:center; justify-content:center; }
 .vc-logo-swatches img { width:100%; max-width:120px; height:auto; }
+/* Photography section */
+.vc-photo-types { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--vc-space-5) var(--vc-space-6); }
+.vc-photo-type { border-top: 2px solid var(--vc-black); padding-top: var(--vc-space-3); }
+.vc-photo-type__name { font-family: var(--vc-font-sans); font-weight: var(--vc-weight-black); font-size: var(--vc-size-h3); margin: 0 0 var(--vc-space-2); }
+.vc-photo-type p { margin: 0 0 var(--vc-space-3); }
+.vc-photo-type__ex { list-style:none; padding:0; margin:0; font-size: var(--vc-size-small); }
+.vc-photo-type__ex li { padding: var(--vc-space-2) 0; border-top: 1px solid var(--vc-border); }
+.vc-photo-type__ex a { font-weight: var(--vc-weight-bold); color: var(--vc-black); }
+.vc-photo-type__ex span { display:block; color: var(--vc-charcoal); font-style: italic; }
+.vc-photo-credit-demo { border:1px solid var(--vc-border); padding: var(--vc-space-4); }
+.vc-photo-credit { margin: var(--vc-space-1) 0 0; font-size: var(--vc-size-small); font-style: italic; color: var(--vc-charcoal); text-align: right; }
+.vc-photo-credit__cap { color: var(--vc-black); }
 </style>
 </head>
 <body>
@@ -45,6 +57,7 @@
   <ul class="vc-nav__links">
     <li><a href="#brand">Brand</a></li>
     <li><a href="#logo">Logo</a></li>
+    <li><a href="#photography">Photography</a></li>
     <li><a href="#color">Color</a></li>
     <li><a href="#type">Type</a></li>
     <li><a href="#article-type">Article type</a></li>
@@ -211,6 +224,128 @@
       <p class="vc-meta" style="margin-bottom: var(--vc-space-2);">Stacked (text only; no logo file)</p>
       <div style="border: 1px solid var(--vc-border); padding: var(--vc-space-6); display:flex; align-items:center; justify-content:center;">
         <span class="vc-wordmark vc-wordmark--stacked" style="font-size: 2.5rem;"><span>VITAL</span><span>CITY</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHOTOGRAPHY ============ -->
+<section id="photography">
+  <div class="vc-section-head">
+    <h2 class="vc-section-head__title">Photography</h2>
+    <a class="vc-section-head__link" href="docs/BRAND.md#photography">Read more →</a>
+  </div>
+  <hr class="vc-hairline">
+
+  <div class="vc-grid vc-grid--2">
+    <div>
+      <p>Photography is Vital City’s main imagery. Nearly every piece runs with a header photo, and nearly all of them are documentary or street photographs of New York, licensed from agencies or bought straight from the photographers who took them. Illustration is kept for contributor portraits.</p>
+      <p>A header photo has to do three things, in this order: be a good picture, with a composition that works as shapes before you know what it shows; fit the piece, broadly rather than literally; and say something about the city. Oblique and funny are fine when a reader can see the connection.</p>
+    </div>
+    <div>
+      <p class="vc-kicker vc-kicker--muted">Rules at a glance</p>
+      <ul>
+        <li>Horizontal. Every header must hold up as a 16:9 crop and still read at thumbnail size.</li>
+        <li>New York City, unless the piece is plainly about somewhere else.</li>
+        <li>Mostly color. Black and white is for history pieces.</li>
+        <li>People in public, going about their lives. Faces are usually small, turned away or partly hidden. Close-ups are rare.</li>
+        <li>Never AI-generated, digitally altered, studio-shot or stock-feeling.</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="vc-kicker vc-kicker--muted" style="margin: var(--vc-space-6) 0 var(--vc-space-3);">The kinds of photos we run</p>
+  <div class="vc-photo-types">
+    <div class="vc-photo-type">
+      <h3 class="vc-photo-type__name">Color street photography</h3>
+      <p>The default. Candid, contemporary, often wry. Layered frames, strong diagonals, color blocks, a small figure in a big scene.</p>
+      <ul class="vc-photo-type__ex">
+        <li><a href="https://www.vitalcitynyc.org/making-micromobility-work-nyc/">Making Micromobility Work</a>: a cyclist hauls a tower of boxes past a construction site. <span>David Tan</span></li>
+        <li><a href="https://www.vitalcitynyc.org/cost-effective-childcare-policy-reforms-nyc/">6 Policy Reforms to Make Childcare Dollars Go Further for Families</a>: kids play around a painted cardboard box on the street. <span>Alex Webb / Magnum Photos</span></li>
+      </ul>
+    </div>
+    <div class="vc-photo-type">
+      <h3 class="vc-photo-type__name">Odd and funny</h3>
+      <p>Humor from juxtaposition, never at anyone’s expense. Weird is a compliment here.</p>
+      <ul class="vc-photo-type__ex">
+        <li><a href="https://www.vitalcitynyc.org/rent-regulation-upsides-nyc-mamdani/">When Rent Regulation Makes Sense</a>: a woman on her fire escape beside two giant stuffed dogs. <span>Ernst Haas / Getty Images</span></li>
+        <li><a href="https://www.vitalcitynyc.org/how-nyc-changed-since-9-11/">A City Forgets. Maybe It’s Supposed To.</a>: rows of World Trade Center snow globes. <span>Martin Parr / Magnum Photos</span></li>
+      </ul>
+    </div>
+    <div class="vc-photo-type">
+      <h3 class="vc-photo-type__name">Abstract, for data and ideas</h3>
+      <p>Data stories and pieces about abstract subjects (ethics, measurement, vacancy, government technology) get graphic, serious abstraction: painterly color, patterns, details.</p>
+      <ul class="vc-photo-type__ex">
+        <li><a href="https://www.vitalcitynyc.org/women-and-guns-data/">What the Data Tell Us About Women and Guns</a>: swirled paint in red, white, blue and gold. <span>Ernst Haas / Getty Images</span></li>
+        <li><a href="https://www.vitalcitynyc.org/campus-sexual-assault-numbers-analysis/">How Big a Problem Is Sexual Assault on Campus?</a>: a chalkboard grid with a faint outlined figure. <span>Alec Soth / Magnum Photos</span></li>
+      </ul>
+    </div>
+    <div class="vc-photo-type">
+      <h3 class="vc-photo-type__name">Archival, for history</h3>
+      <p>Period photographs, often black and white, with a plain caption saying what and when. A present-day policy piece gets one archival picture at most, even when its topic has famous history.</p>
+      <ul class="vc-photo-type__ex">
+        <li><a href="https://www.vitalcitynyc.org/nyc-labor-unions-history-future/">Twilight of the Union City?</a>: women delegates in “Don’t be a scab” sashes. <span>Bettmann / Getty Images</span></li>
+        <li><a href="https://www.vitalcitynyc.org/radiator-steam-heat-history-nyc/">Why Your Pre-War Radiator Runs Hot, Clangs at 3 a.m. and is Painted Silver</a>: a technician at an apartment-house steam boiler. <span>Keystone Features / Hulton Archive / Getty Images</span></li>
+      </ul>
+    </div>
+    <div class="vc-photo-type">
+      <h3 class="vc-photo-type__name">Politics, in motion</h3>
+      <p>Officials doing things, not standing at podiums. When a piece is about who holds power, show the people who hold it.</p>
+      <ul class="vc-photo-type__ex">
+        <li><a href="https://www.vitalcitynyc.org/assessing-mamdani-six-months-in/">Assessing Mamdani Six Months In</a>: the mayor jumps into a public pool in a suit and tie. <span>Ed Reed / Mayoral Photography Office</span></li>
+        <li><a href="https://www.vitalcitynyc.org/the-origins-of-lived-eexperience/">The Origins of ‘Lived Experience’</a>: the mayor with families signing up for 2-K. <span>Ed Reed / Mayoral Photography Office</span></li>
+      </ul>
+    </div>
+    <div class="vc-photo-type">
+      <h3 class="vc-photo-type__name">Hard subjects, handled obliquely</h3>
+      <p>Shootings, assaults, overdoses and deaths get serious pictures: a place, an object, an aftermath, artful shadows. Nothing flip, and no police tape or crime-scene shots.</p>
+      <ul class="vc-photo-type__ex">
+        <li><a href="https://www.vitalcitynyc.org/domestic-violence-gun-deaths-incomplete-picture/">Shine a Light on Domestic Violence Gun Deaths</a>: two lit windows on a dark building. <span>Martynas Katauskas</span></li>
+        <li><a href="https://www.vitalcitynyc.org/older-women-intimate-partner-violence-firearms/">Invisible Victims: Older Women, Intimate Partners and Firearms</a>: a woman with a cane passes an eye poster. <span>Alex Webb / Magnum Photos</span></li>
+      </ul>
+    </div>
+    <div class="vc-photo-type">
+      <h3 class="vc-photo-type__name">Book reviews</h3>
+      <p>A period or street photograph that fits the book’s argument. Never the book cover.</p>
+      <ul class="vc-photo-type__ex">
+        <li><a href="https://www.vitalcitynyc.org/jennifer-doleac-book-review/">Evidence Over Intuition</a>: two men walk past a truck painted with cartoon lightbulbs. <span>Mathias Wasik</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="vc-grid vc-grid--3" style="margin-top: var(--vc-space-6);">
+    <div>
+      <p class="vc-kicker vc-kicker--muted">Handle with care</p>
+      <ul>
+        <li>Avoid stereotype. Pictures of poverty or violence should not default to Black subjects; show the place, an object or an oblique scene. When a piece is about a particular community, show agency, not distress.</li>
+        <li>No close-ups of children’s faces.</li>
+        <li>Never imply that a recognizable person is a victim or an accuser.</li>
+        <li>Nothing that mocks someone caught at a bad moment, and nothing bleak for its own sake: graveyards, bloodstains, people in serious distress.</li>
+        <li>Don’t stretch a metaphor. If the picture only works once you explain the analogy, pick another.</li>
+      </ul>
+    </div>
+    <div>
+      <p class="vc-kicker vc-kicker--muted">Where the photos come from</p>
+      <ul>
+        <li><strong>Getty Images</strong>, including Bloomberg, AFP, Bettmann and the Ernst Haas archive.</li>
+        <li><strong>Magnum Photos</strong>: Alex Webb, Martin Parr, Bruce Davidson, Thomas Hoepker and others.</li>
+        <li><strong>Independent New York photographers</strong>, licensed directly.</li>
+        <li><strong>Redux and AP</strong> for New York politics the big agencies don’t carry.</li>
+        <li><strong>The Mayoral Photography Office</strong> for City Hall pieces.</li>
+        <li><strong>Public archives</strong> for pre-1940 history.</li>
+      </ul>
+      <p>No stock libraries, and nothing that looks like stock.</p>
+    </div>
+    <div>
+      <p class="vc-kicker vc-kicker--muted">Credits</p>
+      <p>Every photo carries a credit as “Name / Agency.” Photographers licensed directly get their name only.</p>
+      <div class="vc-photo-credit-demo">
+        <p class="vc-meta">Agency</p>
+        <p class="vc-photo-credit">Michael Nagle / Bloomberg / Getty Images</p>
+        <p class="vc-meta" style="margin-top: var(--vc-space-3);">Direct license</p>
+        <p class="vc-photo-credit">Melissa O’Shaughnessy</p>
+        <p class="vc-meta" style="margin-top: var(--vc-space-3);">Archival, with caption</p>
+        <p class="vc-photo-credit"><span class="vc-photo-credit__cap">Women delegates aiding striking auto workers.</span> Bettmann / Getty Images</p>
       </div>
     </div>
   </div>

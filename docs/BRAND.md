@@ -103,6 +103,20 @@ Erudite serif by TypeShop Collection. Self-hosted TTF at `fonts/GascogneTS-Light
 - **Depict the grit and charm of New York** (and occasionally other cities). Artistic or documentary — never advocacy or activism.
 - **Avoid** overtly pessimistic subjects (graveyards, bloodstains, people in serious distress), stereotype-reinforcing images, AI-generated or digitally-manipulated images, stock studio shoots, and generic nondescript photos.
 - **Signature treatment:** photo with a white text-panel tucked into the lower-left corner, overlapping the image.
+- **Format:** every header must hold up as a horizontal 16:9 crop and still read at thumbnail size. New York City locations unless the piece is plainly about somewhere else.
+- **Order of judgment:** a good picture first (composition that works as shapes), then a broad fit with the piece, then something it says about the city.
+
+### Kinds of photos we run
+
+- **Color street photography** — the default. Candid, contemporary, often wry; faces usually small or turned away.
+- **Odd and funny** — humor from juxtaposition, never at anyone's expense.
+- **Abstract** — for data stories and abstract subjects: painterly color, patterns, details.
+- **Archival** — for history pieces, with a plain caption. One at most on a present-day policy piece.
+- **Politics in motion** — officials doing things, not podium press conferences.
+- **Hard subjects, obliquely** — a place, an object, an aftermath. Nothing flip; no police tape.
+- **Book reviews** — a period or street photo that fits the argument, never the cover.
+
+Sources: Getty, Magnum, independent New York photographers licensed directly, Redux and AP for New York politics, the Mayoral Photography Office, public archives for pre-1940 history. Credits run "Name / Agency"; direct licenses carry the name only. See the Photography section of `index.html` for examples.
 
 ## Illustration
 
