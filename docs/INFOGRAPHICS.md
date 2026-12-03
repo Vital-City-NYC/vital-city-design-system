@@ -124,6 +124,8 @@ Both are standard Vital City deliverables, and the answer changes the build. Ask
 - **Full-screen** — a standalone GitHub Pages URL. The norm for project hubs, dashboards and explorers.
 - **Embedded** — sits inside a Ghost article column. For static infographics, the whole `index.html` pastes into a Ghost HTML card; keep the file lean and the card ~700px so it fits the column. For interactive pages, use the `?embed=1` + postMessage pattern in [`DASHBOARDS.md`](DASHBOARDS.md).
 
+An embedded chart that looks like a Flourish chart also publishes `chart-data.json`, so it gets the same four buttons under it on the site as Flourish charts (see "Chart buttons" in [`DASHBOARDS.md`](DASHBOARDS.md) §6). Maps, explorers, calculators, diagrams and other tools don't.
+
 ## 8. Pre-ship checklist
 
 - [ ] Headline in `halyard-text` 900 — not `halyard-display` — sentence case, analytical rather than descriptive.
@@ -138,3 +140,4 @@ Both are standard Vital City deliverables, and the answer changes the build. Ask
 - [ ] Card border 1px black, square corners, no shadow.
 - [ ] Interactive or custom charts still pass the visual test against a Flourish chart of the same type in their resting state.
 - [ ] Methodology is disclosed somewhere the reader can reach.
+- [ ] A Flourish-style chart embedded on the site publishes `chart-data.json`, built by a script from the chart's data, with the chart's own labels, headline and linked sources. Not for maps, explorers or tools.

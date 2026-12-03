@@ -147,6 +147,25 @@ Three more rules: never use a fixed `padding-top` aspect ratio for an interactiv
 
 **Compact mode** is a third option: `body.compact` hides the stats strip, secondary panels and source line, leaving head, toolbar, map and legend, for when the host article already carries the context. Full-screen restores everything.
 
+**Chart buttons (Flourish-style charts only).** On vitalcitynyc.org every Flourish chart gets a row of four buttons under it: "See the data behind this chart," "Download the data," "Open full size" and "Link to this chart." They come from `vc-chart-tools.js` (repo `Vital-City-NYC/vc-chart-tools`), which every page loads from the Site footer. Our own GitHub Pages charts get the same row only if they opt in, and only charts that look like a Flourish chart should: a bar, line, scatter, heatmap, donut or a set of them in tabs. Never opt in a map, explorer, dashboard, calculator, diagram, stepper or anything else with its own controls.
+
+To opt in, publish `chart-data.json` in the same folder as the chart's page, written by a script from the chart's own data (never by hand, so it can't drift; if the data refreshes on a schedule, the same job writes and commits it):
+
+```json
+{ "charts": [ {
+    "key": "yearly",
+    "title": "The chart's headline",
+    "subtitle": "Optional",
+    "decimals": 1,
+    "tables": [ { "name": "By year", "rows": [["Year", "Homes"], [1960, 35248]] } ],
+    "sources": [ { "name": "Rent Guidelines Board, 2026 Housing Supply Report", "url": "https://..." } ]
+} ] }
+```
+
+The first row of each table is the header. Use the chart's own labels and headline, and the same sources as its source line, linked. `key`, `subtitle` and `decimals` are optional. When one folder holds several charts, `key` says which entry belongs to which embed: `&chart=<key>` in the embed address wins, otherwise the page's file name (`bargaining-heatmap.html` is `bargaining-heatmap`; `index.html` counts as none). `key` can be a list, for a chart embedded alone and as part of a set. A page that holds several charts should honor `?chart=<key>` by showing only that one, embedded or full size, so "Open full size" opens the right chart.
+
+Once a chart opts in, the "Open full screen" link in its Ghost embed snippet is hidden on the site, since "Open full size" replaces it. Nothing changes in Ghost. Examples: `nyc-housing-century` (two charts, `&chart=`), `nyc-education-policy-charts` (two pages in one folder), `nyc-noise-complaints-map/charts/` (a tabbed set, refreshed daily) and `homicide-funding-scatter`.
+
 ## 7. Responsive and accessible
 
 - Stats strip reflows 4 → 2×2 under 600px; toolbars wrap; map height shrinks but never below ~340px.
